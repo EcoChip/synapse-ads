@@ -1,0 +1,35 @@
+# Dependencias y entornos
+node_modules/
+.env
+.env.local
+.env.*.local
+*.env
+
+# Archivos de sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Registros y temporales
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.log
+.temp/
+.tmp/
+dist/
+build/
+.cache/
+
+# Archivos de empaquetado y backups
+*.zip
+*.tar.gz
+*.bak
